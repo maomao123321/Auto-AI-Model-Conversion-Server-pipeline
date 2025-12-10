@@ -1,4 +1,4 @@
-## MCP Optimization Service
+## Auto Optimization Service Pipeline
 
 The service provides a REST endpoint that accepts a Hugging Face `model_id` and produces deployment-ready artifacts (ONNX, TensorRT, CoreML, OpenVINO, TFLite, Qualcomm QNN). It auto-detects processors, builds dummy inputs, exports ONNX, fans out to format-specific pipelines, and reports optimization plus benchmarking metrics (TTFT, P95 latency, throughput, power, memory usage). Benchmarking currently runs on CPU via ONNX Runtime and returns placeholders for unsupported formats.
 
